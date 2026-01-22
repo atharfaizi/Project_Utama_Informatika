@@ -1,0 +1,40 @@
+# ===== GLOBAL =====
+.DS_Store
+*.log
+.env
+.env.*
+*.iml
+
+# ===== NODE / BACKEND =====
+node_modules/
+dist/
+build/
+coverage/
+
+# ===== REACT / WEB =====
+node_modules/
+build/
+dist/
+
+# ===== FLUTTER / MOBILE =====
+.dart_tool/
+.packages
+.pub/
+build/
+android/.gradle/
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== BIG FILES / BINARIES =====
+*.zip
+*.exe
+
+# optional: uploads besar kalau tidak mau push gambar
+# k1coffee_backend/uploads/
